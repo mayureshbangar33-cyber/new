@@ -1,0 +1,7 @@
+{
+  "name": "NutriAI - Meal Planner",
+  "description": "A comprehensive fitness and nutrition app focusing on Maharashtrian cuisine with AI-powered meal planning, calorie tracking, and progress visualization.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
